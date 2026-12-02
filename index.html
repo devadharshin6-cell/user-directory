@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>User Directory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="top">
+      <div>
+        <h1>Who's who</h1>
+        <p class="count" id="count" aria-live="polite"></p>
+      </div>
+      <button id="reload" class="btn" type="button">Reload list</button>
+    </header>
+
+    <div class="search">
+      <label for="search">Find someone by name</label>
+      <input id="search" type="search" placeholder="Try &quot;clem&quot; or &quot;ervin&quot;" autocomplete="off">
+    </div>
+
+    <p id="loading" class="notice" role="status" hidden>Fetching people…</p>
+
+    <div id="error" class="notice notice--error" role="alert" hidden>
+      <p id="error-text"></p>
+      <button id="retry" class="btn btn--small" type="button">Try again</button>
+    </div>
+
+    <p id="empty" class="notice" hidden></p>
+
+    <ul id="list" class="list"></ul>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
